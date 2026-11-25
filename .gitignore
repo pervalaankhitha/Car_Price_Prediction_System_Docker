@@ -1,0 +1,15 @@
+
+myenv/
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+
+mlruns/
+mlflow.db
+
+.ipynb_checkpoints/
+*.log
+
+.DS_Store

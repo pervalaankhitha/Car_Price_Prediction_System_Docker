@@ -1,0 +1,28 @@
+stages:
+  train:
+    cmd: python train.py
+    deps:
+      - train.py
+      - Data/car_data.csv
+      - src/data_ingestion.py
+      - src/data_preprocessing.py
+      - src/feature_engineering.py
+      - src/model_building.py
+      - src/model_evaluation.py
+    params:
+      - preprocessing.test_size
+      - preprocessing.random_state
+      - models.knn.n_neighbors
+      - models.knn.weights
+      - models.decision_tree.max_depth
+      - models.random_forest.n_estimators
+      - models.gradient_boosting.n_estimators
+      - models.gradient_boosting.learning_rate
+      - models.gradient_boosting.max_depth
+    outs:
+      - models/final_car_price_model.pkl
+      - models/all_car_price_models.pkl
+    metrics:
+      - reports/car_price_model_comparison.csv
+      - reports/car_price_overfitting_check.csv
+      - reports/model_selection.csv

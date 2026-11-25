@@ -1,0 +1,65 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python train.py
+    deps:
+    - path: Data/car_data.csv
+      hash: md5
+      md5: 9fae62726d03483a203e799e9580d2f4
+      size: 55681
+    - path: src/data_ingestion.py
+      hash: md5
+      md5: 30e217c615992cd461fba9e86f9e8b8c
+      size: 732
+    - path: src/data_preprocessing.py
+      hash: md5
+      md5: 5023fb40c94addce45fef68c2993fcae
+      size: 2131
+    - path: src/feature_engineering.py
+      hash: md5
+      md5: 67e23bf158890a254f4b4b35d0fbec71
+      size: 1261
+    - path: src/model_building.py
+      hash: md5
+      md5: 6fdcfdca263a841f759925cb68916804
+      size: 1902
+    - path: src/model_evaluation.py
+      hash: md5
+      md5: 10fb2f7cff83379ba372ef629efec616
+      size: 3373
+    - path: train.py
+      hash: md5
+      md5: 237a2b9d853668f87d60140d43b68f0e
+      size: 1016
+    params:
+      params.yaml:
+        models.decision_tree.max_depth: 15
+        models.gradient_boosting.learning_rate: 0.1
+        models.gradient_boosting.max_depth: 3
+        models.gradient_boosting.n_estimators: 200
+        models.knn.n_neighbors: 5
+        models.knn.weights: distance
+        models.random_forest.n_estimators: 200
+        preprocessing.random_state: 42
+        preprocessing.test_size: 0.2
+    outs:
+    - path: models/all_car_price_models.pkl
+      hash: md5
+      md5: ca6c1199f134b1edb0a5af3261b3b57b
+      size: 5063550
+    - path: models/final_car_price_model.pkl
+      hash: md5
+      md5: 8949481b713dedbf602cbde9d347b308
+      size: 72423
+    - path: reports/car_price_model_comparison.csv
+      hash: md5
+      md5: 60d4b13f85f319e4762cba163cd4f7b9
+      size: 670
+    - path: reports/car_price_overfitting_check.csv
+      hash: md5
+      md5: 0b7dbac7beb8765ffccb63a44d042165
+      size: 473
+    - path: reports/model_selection.csv
+      hash: md5
+      md5: 3d953c94021ef4deb80998408eacebf0
+      size: 151
