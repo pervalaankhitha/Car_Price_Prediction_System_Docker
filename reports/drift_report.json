@@ -1,0 +1,89 @@
+{
+    "timestamp": "2026-11-26T10:44:54.208395+00:00",
+    "reference_samples": 434,
+    "current_samples": 50,
+    "total_features": 7,
+    "drifted_features": 0,
+    "drift_share_pct": 0.0,
+    "dataset_drift_detected": false,
+    "dataset_drift_threshold_pct": 50.0,
+    "features": {
+        "Year": {
+            "drift_detected": false,
+            "p_value": 0.44637281299278175,
+            "ks_statistic": 0.12497695852534563,
+            "threshold": 0.05,
+            "reference_mean": 2009.3041474654378,
+            "reference_std": 9.420275776311236,
+            "current_mean": 2006.82,
+            "current_std": 10.426293684718457,
+            "mean_shift": -2.4841474654379
+        },
+        "Engine HP": {
+            "drift_detected": false,
+            "p_value": 0.40744058781533776,
+            "ks_statistic": 0.1289400921658986,
+            "threshold": 0.05,
+            "reference_mean": 240.56451612903226,
+            "reference_std": 78.5192261751461,
+            "current_mean": 234.48,
+            "current_std": 82.176697426947,
+            "mean_shift": -6.0845161290322665
+        },
+        "Engine Cylinders": {
+            "drift_detected": false,
+            "p_value": 0.9999999999990805,
+            "ks_statistic": 0.027096774193548386,
+            "threshold": 0.05,
+            "reference_mean": 5.264976958525345,
+            "reference_std": 1.0717654690589948,
+            "current_mean": 5.28,
+            "current_std": 1.020588065773846,
+            "mean_shift": 0.015023041474655052
+        },
+        "Number of Doors": {
+            "drift_detected": false,
+            "p_value": 1.0,
+            "ks_statistic": 0.012258064516129033,
+            "threshold": 0.05,
+            "reference_mean": 3.064516129032258,
+            "reference_std": 0.9979166644037433,
+            "current_mean": 3.04,
+            "current_std": 0.9991996797437437,
+            "mean_shift": -0.02451612903225797
+        },
+        "highway MPG": {
+            "drift_detected": false,
+            "p_value": 0.13888821304679372,
+            "ks_statistic": 0.16838709677419356,
+            "threshold": 0.05,
+            "reference_mean": 28.942396313364057,
+            "reference_std": 6.428902176715277,
+            "current_mean": 28.22,
+            "current_std": 7.3356390314682205,
+            "mean_shift": -0.7223963133640581
+        },
+        "city mpg": {
+            "drift_detected": false,
+            "p_value": 0.6151867582706956,
+            "ks_statistic": 0.10930875576036866,
+            "threshold": 0.05,
+            "reference_mean": 20.42396313364055,
+            "reference_std": 4.657878411699906,
+            "current_mean": 20.34,
+            "current_std": 5.323945905059516,
+            "mean_shift": -0.08396313364055175
+        },
+        "Popularity": {
+            "drift_detected": false,
+            "p_value": 0.9801245262950391,
+            "ks_statistic": 0.06654377880184331,
+            "threshold": 0.05,
+            "reference_mean": 1999.0622119815669,
+            "reference_std": 1293.8383107910674,
+            "current_mean": 1944.72,
+            "current_std": 1226.730957300744,
+            "mean_shift": -54.342211981566834
+        }
+    }
+}

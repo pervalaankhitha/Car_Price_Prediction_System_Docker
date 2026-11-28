@@ -3,9 +3,11 @@ streamlit
 pandas
 numpy
 scikit-learn
+scipy
 joblib
 matplotlib
 seaborn
 optuna
 mlflow
 optuna-integration[mlflow]
+pytest

@@ -1,0 +1,44 @@
+
+project:
+  name: Car_Price_Prediction
+  target: "MSRP (Manufacturer's suggested retail Price)"
+
+data:
+  path: Data/car_data.csv
+  test_size: 0.2
+  random_state: 42
+
+preprocessing:
+  numerical_strategy: median
+  categorical_strategy: most_frequent
+  scaling: StandardScaler
+  encoding: OneHotEncoder
+  ordinal_column: Vehicle Size
+  ordinal_categories:
+    - Compact
+    - Midsize
+    - Large
+
+models:
+  - LinearRegression
+  - KNN
+  - SVR
+  - DecisionTree
+  - RandomForest
+  - GradientBoosting
+
+evaluation:
+  metrics:
+    - MAE
+    - MSE
+    - RMSE
+    - R2
+
+mlflow:
+  experiment_name: Car_Price_Prediction
+  tracking_uri: ./mlruns
+
+output:
+  model_dir: models
+  report_dir: reports
+  best_model: models/final_car_price_model.pkl
