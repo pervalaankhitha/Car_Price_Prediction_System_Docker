@@ -380,6 +380,11 @@ Open:
 
 ```text
 http://localhost:8501
+Open http://localhost:8501 in your browser. The app features:
+
+🚗 Live Inference: Real-time prediction with interactive sliders and class probabilities.
+📊 Model Lineage: Benchmark table across all 6 candidate models and selection rationale.
+🛡️ Data Drift: Live production traffic view and one-click drift detection.
 ```
 
 ---
@@ -423,7 +428,7 @@ docker stop car-price-app
 ```bash
 docker start car-price-app
 ```
-
+Visit http://localhost:8501 to interact with the running container.
 ---
 
 ## 📊 Project Goals
