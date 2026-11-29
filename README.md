@@ -15,8 +15,9 @@ An end-to-end Machine Learning Operations (MLOps) system for predicting automobi
 ## 🏛️ System Architecture
 
 The project follows a modular machine learning architecture designed to automate model training, evaluation, deployment, and monitoring.
+## 🏛️ System Architecture
 
-![Car Price Prediction MLOps Architecture](mermaid-diagram.png)
+![Car Price Prediction MLOps Architecture](Architecture.png)
 
 ## 📁 Repository Directory Structure
 
