@@ -376,10 +376,6 @@ pytest tests/ -v
 streamlit run app.py
 ```
 
-Open:
-
-```text
-
 Open http://localhost:8501 in your browser. The app features:
 
 🚗 Live Inference: Real-time prediction with interactive sliders and class probabilities.
