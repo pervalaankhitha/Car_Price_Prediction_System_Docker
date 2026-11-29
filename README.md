@@ -384,35 +384,8 @@ Open http://localhost:8501 in your browser. The app features:
 
 🛡️ Data Drift: Live production traffic view and one-click drift detection.
 ```
-🐳 Docker Deployment
-
-The project supports containerized deployment using Docker.
-
-Build the Docker Image
-
-docker build -t car-price-prediction .
-
-Run the Container
-
-docker run -d -p 8501:8501 --name car-price-app car-price-prediction
-
-Check Running Containers
-
-docker ps
-
-Access the Application
-
-http://localhost:8501
-
-Stop the Container
-
-docker stop car-price-app
-
-Restart the Container
-
-docker start car-price-app
-
-
+```
+## 🐳 Docker Deployment
 The project supports containerized deployment using Docker.
 
 ### Build the Docker Image
